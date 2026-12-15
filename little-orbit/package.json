@@ -1,0 +1,1 @@
+{"name":"little-orbit-together","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node --test tests/*.test.cjs"},"dependencies":{"@netlify/blobs":"11.1.13"},"engines":{"node":">=20"}}
